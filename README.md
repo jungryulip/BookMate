@@ -249,6 +249,7 @@ mvnw.cmd verify
 
 - GitHub의 Ubuntu 실행 환경(JDK 21, Docker)에서 `./mvnw -B verify`를 실행합니다.
 - 별도 시크릿이나 `.env` 없이 동작합니다. DB는 테스트 중에 띄우는 임시 Oracle만 사용합니다.
+- Pull Request에는 테스트 결과(단위·통합 통과/실패 수, 실패한 테스트 목록)를 **코멘트 하나로** 남기고, 새로 push할 때마다 그 코멘트를 갱신합니다. 같은 요약은 각 실행의 Summary 화면에도 표시됩니다.
 - 실패한 경우 각 실행의 **Artifacts**에서 `test-reports`(테스트 결과 리포트)를 내려받아 원인을 확인할 수 있습니다.
 
 ## 🔗 프록시 구현
