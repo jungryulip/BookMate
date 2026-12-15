@@ -31,10 +31,6 @@ public class DBInit {
             .ignoreIfMissing()
             .load();
 
-    private static final String URL = requireEnv("DB_URL");
-    private static final String USER = requireEnv("DB_USER");
-    private static final String PASSWORD = requireEnv("DB_PASSWORD");
-
     private static String requireEnv(String key) {
         String value = dotenv.get(key);
         if (value == null || value.isBlank()) {
@@ -49,24 +45,36 @@ public class DBInit {
         try {
             Class.forName("oracle.jdbc.OracleDriver");
 
-            try (Connection conn = DriverManager.getConnection(URL, USER, PASSWORD)) {
-                runSql(conn, PROJECT_ROOT.resolve("db/schema.sql"));
-                System.out.println("스키마 초기화됨");
-                importUsers(conn, PROJECT_ROOT.resolve("db/users.csv"));
-                System.out.printf("유저 %,d명 적재됨%n", queryCount(conn,
-                        "SELECT COUNT(*) FROM MEMBER WHERE role='USER' AND login_id <> 'bookmate_system'"));
-                importBooks(conn, PROJECT_ROOT.resolve("db/books.csv"));
-                System.out.printf("책 %,d권 적재됨%n", queryCount(conn, "SELECT COUNT(*) FROM BOOK"));
-                importRatings(conn, PROJECT_ROOT.resolve("db/ratings.csv"));
-                System.out.printf("평점·후기 %,d개 적재됨%n", queryCount(conn, "SELECT COUNT(*) FROM RATING"));
-                importSeedData(conn);
-                verifySeedCounts(conn);
-                System.out.println("초기 데이터 검증 완료");
+            // 접속 정보는 실제로 실행할 때만 .env에서 읽음(클래스 로딩만으로는 읽지 않음)
+            String url = requireEnv("DB_URL");
+            String user = requireEnv("DB_USER");
+            String password = requireEnv("DB_PASSWORD");
+            try (Connection conn = DriverManager.getConnection(url, user, password)) {
+                initialize(conn);
             }
 
         } catch (Exception e) {
             throw new IllegalStateException("DB 초기화에 실패했습니다.", e);
         }
+    }
+
+    /**
+     * 넘겨받은 연결에 스키마를 다시 만들고 db/*.csv 초기 데이터를 적재·검증합니다.
+     * 통합 테스트는 테스트용 컨테이너 연결을 넘겨 개발 DB를 건드리지 않습니다.
+     */
+    public static void initialize(Connection conn) throws Exception {
+        runSql(conn, PROJECT_ROOT.resolve("db/schema.sql"));
+        System.out.println("스키마 초기화됨");
+        importUsers(conn, PROJECT_ROOT.resolve("db/users.csv"));
+        System.out.printf("유저 %,d명 적재됨%n", queryCount(conn,
+                "SELECT COUNT(*) FROM MEMBER WHERE role='USER' AND login_id <> 'bookmate_system'"));
+        importBooks(conn, PROJECT_ROOT.resolve("db/books.csv"));
+        System.out.printf("책 %,d권 적재됨%n", queryCount(conn, "SELECT COUNT(*) FROM BOOK"));
+        importRatings(conn, PROJECT_ROOT.resolve("db/ratings.csv"));
+        System.out.printf("평점·후기 %,d개 적재됨%n", queryCount(conn, "SELECT COUNT(*) FROM RATING"));
+        importSeedData(conn);
+        verifySeedCounts(conn);
+        System.out.println("초기 데이터 검증 완료");
     }
 
     private static void importBooks(Connection conn, Path path) throws Exception {
