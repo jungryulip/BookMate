@@ -4,9 +4,11 @@
 
 **책을 발견하고 평가하며, 다른 독자와 취향을 공유하는 도서 커뮤니티**
 
+[![Test](https://github.com/jungryulip/BookMate/actions/workflows/test.yml/badge.svg)](https://github.com/jungryulip/BookMate/actions/workflows/test.yml)
+
 ▶️ [**BookMate 시연 영상 보기**](https://youtu.be/CWcD3AWFWKk)
 
-[기능](#-주요-기능) &nbsp;&nbsp;|&nbsp;&nbsp; [아키텍처](#-아키텍처) &nbsp;&nbsp;|&nbsp;&nbsp; [실행](#-로컬-실행)
+[기능](#-주요-기능) &nbsp;&nbsp;|&nbsp;&nbsp; [아키텍처](#-아키텍처) &nbsp;&nbsp;|&nbsp;&nbsp; [실행](#-로컬-실행) &nbsp;&nbsp;|&nbsp;&nbsp; [테스트](#-테스트)
 
 </div>
 
@@ -240,6 +242,14 @@ mvnw.cmd verify
 ```
 
 테스트 결과는 `backend/target/surefire-reports`(단위)와 `backend/target/failsafe-reports`(통합)에 저장됩니다.
+
+### 자동 실행 (GitHub Actions)
+
+`main`에 push하거나 Pull Request를 열면 [`.github/workflows/test.yml`](.github/workflows/test.yml)이 단위·통합 테스트를 모두 실행합니다. 결과는 저장소의 **Actions** 탭과 상단 배지에서 확인할 수 있고, Actions 탭에서 **Run workflow**로 직접 실행할 수도 있습니다.
+
+- GitHub의 Ubuntu 실행 환경(JDK 21, Docker)에서 `./mvnw -B verify`를 실행합니다.
+- 별도 시크릿이나 `.env` 없이 동작합니다. DB는 테스트 중에 띄우는 임시 Oracle만 사용합니다.
+- 실패한 경우 각 실행의 **Artifacts**에서 `test-reports`(테스트 결과 리포트)를 내려받아 원인을 확인할 수 있습니다.
 
 ## 🔗 프록시 구현
 
