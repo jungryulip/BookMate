@@ -11,6 +11,13 @@ import java.util.List;
 import java.util.NoSuchElementException;
 
 public class PostService {
+
+    /**
+     * 게시글에 쓸 수 있는 장르(화면 표시 순서). 게시글 목록 탭, 작성·수정 선택지와
+     * 같아야 하며 PostGenreConsistencyTest가 이를 검사합니다.
+     */
+    public static final List<String> POST_GENRES =
+            List.of("소설", "판타지", "SF", "추리", "인문", "자기계발", "과학", "IT");
     private final PostDAO postDAO;
 
     public PostService() {
@@ -344,10 +351,7 @@ public class PostService {
             return false;
         }
 
-        return switch (genre.trim()) {
-            case "소설", "판타지", "SF", "추리", "인문", "자기계발", "과학", "IT" -> true;
-            default -> false;
-        };
+        return POST_GENRES.contains(genre.trim());
     }
 
     /* 게시글 번호 검증 */
