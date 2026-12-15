@@ -76,6 +76,20 @@
             <artifactId>tomcat-embed-jasper</artifactId>
             <version>10.1.57</version>
         </dependency>
+
+        <!-- 테스트: JUnit 5(테스트 실행) + Mockito(HttpServletRequest 등 서블릿 객체 대역) -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.11.4</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-core</artifactId>
+            <version>5.14.2</version>
+            <scope>test</scope>
+        </dependency>
     </dependencies>
 
     <build>
@@ -87,6 +101,15 @@
                 <version>3.13.0</version>
                 <configuration>
                     <release>21</release>
+                    <!-- JDK 23부터는 클래스패스의 어노테이션 프로세서를 자동 실행하지 않으므로
+                         Lombok을 명시해야 getter/setter가 생성됨 (JDK 21에서도 그대로 동작) -->
+                    <annotationProcessorPaths>
+                        <path>
+                            <groupId>org.projectlombok</groupId>
+                            <artifactId>lombok</artifactId>
+                            <version>1.18.42</version>
+                        </path>
+                    </annotationProcessorPaths>
                 </configuration>
             </plugin>
             <plugin>
@@ -98,6 +121,12 @@
                         실행 시 -Dexec.mainClass=다른클래스명 을 붙이면 그 클래스가 대신 실행됨 -->
                     <mainClass>${exec.mainClass}</mainClass>
                 </configuration>
+            </plugin>
+            <!-- mvn test 시 JUnit 5 테스트 실행 -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.5.2</version>
             </plugin>
         </plugins>
     </build>
