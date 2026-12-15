@@ -119,4 +119,29 @@ class PostServiceIT extends IntegrationTest {
         PostPageDTO found = service.getPostPage(null, null, title, "latest", 1, 10);
         assertTrue(found.posts().stream().anyMatch(p -> p.getPostId() == postId));
     }
+
+    @Test
+    @DisplayName("장르 '소설' 게시글을 등록하고 장르 필터로 찾을 수 있다. 목록에 없는 장르는 거부한다")
+    void novelGenre() {
+        PostDTO post = new PostDTO();
+        post.setMemberId(Fixtures.newMember());
+        post.setCategory("REVIEW");
+        post.setGenre("소설");
+        post.setTitle("소설 후기 " + Fixtures.suffix());
+        post.setContent("소설 장르 게시글");
+        long postId = service.createPost(post);
+
+        assertEquals("소설", service.getPostDetail(postId).getGenre());
+        PostPageDTO novels = service.getPostPage(null, "소설", null, "latest", 1, 50);
+        assertTrue(novels.posts().stream().anyMatch(p -> p.getPostId() == postId));
+        assertTrue(novels.posts().stream().allMatch(p -> "소설".equals(p.getGenre())));
+
+        PostDTO unknown = new PostDTO();
+        unknown.setMemberId(Fixtures.newMember());
+        unknown.setCategory("REVIEW");
+        unknown.setGenre("요리");
+        unknown.setTitle("없는 장르");
+        unknown.setContent("본문");
+        assertThrows(IllegalArgumentException.class, () -> service.createPost(unknown));
+    }
 }

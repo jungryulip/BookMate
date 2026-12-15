@@ -345,7 +345,7 @@ public class PostService {
         }
 
         return switch (genre.trim()) {
-            case "판타지", "SF", "추리", "인문", "자기계발", "과학", "IT" -> true;
+            case "소설", "판타지", "SF", "추리", "인문", "자기계발", "과학", "IT" -> true;
             default -> false;
         };
     }
