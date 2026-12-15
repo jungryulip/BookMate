@@ -45,6 +45,7 @@ BookMate는 도서 검색과 평점 기록을 중심으로 개인 책장, 티어
 | **Data Format** | `Gson` | Java 객체와 JSON 요청·응답 변환 |
 | **External API** | `Aladin OpenAPI` | ISBN 기반 도서 검색과 메타데이터 수집 |
 | **Build** | `Maven` | 의존성 및 빌드 관리 |
+| **Test** | `JUnit 5` `Mockito` `Testcontainers` | 단위 테스트, 서블릿 객체 대역, 임시 Oracle 기반 통합 테스트 |
 
 ## 🏗️ 아키텍처
 
@@ -133,6 +134,10 @@ book-inven/
 │  │  ├─ dto/          # 요청·응답 데이터
 │  │  ├─ filter/       # 관리자 권한 필터
 │  │  └─ util/         # DB, 세션, 암호화, 응답 유틸리티
+│  ├─ src/test/java/
+│  │  ├─ util/, filter/, service/  # 단위 테스트(*Test, DB 불필요)
+│  │  ├─ integration/  # DB 통합 테스트(*IT, Docker 필요)
+│  │  └─ support/      # 테스트용 Oracle 준비·데이터 생성 도구
 │  └─ pom.xml
 ├─ frontend/
 │  ├─ pages/           # 기능별 HTML 화면
@@ -182,6 +187,59 @@ scripts\start.bat
 ```
 
 내장 Tomcat이 시작되면 `http://localhost:8080`으로 접속합니다. 서버를 종료하려면 실행 중인 창에서 `Ctrl+C`를 누릅니다.
+
+## 🧪 테스트
+
+테스트는 DB 없이 도는 **단위 테스트**와, 임시 Oracle에서 실제 SQL까지 검증하는 **통합 테스트**로 나뉩니다.
+
+| 구분 | 실행 명령 | 필요 환경 | 대상 |
+| :--- | :--- | :--- | :--- |
+| **단위 테스트** (`*Test`) | `test` | JDK 21 이상 | 비밀번호 해시, 이미지 URL 변환, 응답·세션 유틸, 관리자 권한 필터, 서비스 입력값 검증, 게시글 장르의 화면·서버 일치 |
+| **통합 테스트** (`*IT`) | `verify` | JDK 21 이상 + Docker | 회원, 평점, 게시글, 댓글·좋아요, 신고·관리자 기능, 책 등록 신청·검토, 책 목록 |
+
+### 단위 테스트
+
+`backend` 폴더에서 실행합니다. DB와 `.env`가 없어도 됩니다.
+
+```bash
+cd backend
+./mvnw test
+```
+
+```powershell
+cd backend
+mvnw.cmd test
+```
+
+### 단위 + 통합 테스트
+
+Docker를 켠 상태에서 실행합니다. 단위 테스트를 먼저 실행한 뒤 통합 테스트를 이어서 실행합니다.
+
+```bash
+cd backend
+./mvnw verify
+```
+
+```powershell
+cd backend
+mvnw.cmd verify
+```
+
+- 실행할 때마다 Testcontainers가 `gvenzl/oracle-free:23-slim-faststart` 컨테이너를 새로 띄우고, `db/schema.sql`과 `db/*.csv` 초기 데이터를 적재합니다. 처음 한 번은 이미지 내려받기 시간이 걸리고, 이후에는 준비에 약 30초가 걸립니다.
+- 테스트는 이 임시 DB에만 연결하며 `.env`의 개발 DB는 읽지도 변경하지도 않습니다. 다른 DB에 연결되면 데이터를 넣기 전에 중단합니다.
+- 테스트가 끝나면 컨테이너는 자동으로 삭제됩니다. Docker가 꺼져 있으면 통합 테스트는 실패하지 않고 건너뜁니다.
+
+### 특정 테스트만 실행
+
+```bash
+# 단위 테스트 클래스 하나
+./mvnw test -Dtest=PasswordUtilTest
+
+# 통합 테스트 클래스 하나 (단위 테스트는 건너뜀)
+./mvnw verify -Dit.test=PostServiceIT -Dtest=NONE -Dsurefire.failIfNoSpecifiedTests=false
+```
+
+테스트 결과는 `backend/target/surefire-reports`(단위)와 `backend/target/failsafe-reports`(통합)에 저장됩니다.
 
 ## 🔗 프록시 구현
 
