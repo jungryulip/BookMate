@@ -15,6 +15,7 @@ concurrency:
 
 permissions:
   contents: read
+  pull-requests: write   # PR에 테스트 결과 코멘트 작성
 
 jobs:
   test:
@@ -54,3 +55,12 @@ jobs:
             backend/target/failsafe-reports/
           if-no-files-found: ignore
           retention-days: 14
+
+      # 테스트 결과를 실행 요약(Job Summary)에 남기고, PR이면 코멘트 하나를 작성·갱신
+      - name: 테스트 결과 요약·PR 코멘트
+        if: always()
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const report = require('./.github/scripts/test-report.js');
+            await report({ github, context, core });
