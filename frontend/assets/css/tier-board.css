@@ -1,0 +1,108 @@
+/*
+ * 티어 보드 공통 스타일
+ * 티어 페이지(tier.css)와 게시글 상세(post.css)가 같이 씁니다.
+ * 드래그·툴팁·통계 같은 티어 페이지 전용 동작은 tier.css에 있습니다.
+ *
+ * 구조: .tier-board > .tier-row > (.tier-label + .tier-dropzone > .tier-book > img + span)
+ */
+.tier-board {
+  overflow: hidden;
+  border: 1px solid var(--teal-200);
+  border-radius: var(--radius-lg);
+  background: var(--gray-50);
+}
+
+.tier-row {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  min-height: 104px;
+  border-bottom: 1px solid var(--teal-200);
+}
+
+.tier-row:last-child {
+  border-bottom: 0;
+}
+
+.tier-label {
+  display: grid;
+  place-items: center;
+  color: var(--gray-900);
+  font-size: var(--text-4xl);
+  font-weight: var(--weight-black);
+}
+
+.tier-row:nth-child(1) .tier-label { background: var(--tier-s); }
+.tier-row:nth-child(2) .tier-label { background: var(--tier-a); }
+.tier-row:nth-child(3) .tier-label { background: var(--tier-b); }
+.tier-row:nth-child(4) .tier-label { background: var(--tier-c); }
+.tier-row:nth-child(5) .tier-label { background: var(--tier-d); }
+
+.tier-dropzone {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: var(--space-2);
+  min-height: 104px;
+  padding: var(--space-1);
+}
+
+.tier-book {
+  position: relative;
+  width: 68px;
+}
+
+.tier-book img {
+  display: block;
+  width: 68px;
+  height: 62px;
+  object-fit: cover;
+  border-radius: var(--radius-xs);
+  background: var(--gray-150);
+}
+
+.tier-book span {
+  display: -webkit-box;
+  min-height: 30px;
+  margin-top: var(--space-1);
+  overflow: hidden;
+  color: var(--color-text);
+  font-size: var(--text-2xs);
+  line-height: var(--leading-snug);
+  text-overflow: ellipsis;
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+/* 연한 보드: 게시글 안에서 보여주는 읽기 전용 티어리스트 */
+.tier-board-soft {
+  border-radius: var(--radius-md);
+}
+
+.tier-board-soft .tier-label {
+  color: inherit;
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-bold);
+}
+
+.tier-board-soft .tier-row:nth-child(1) .tier-label { background: var(--tier-s-soft); }
+.tier-board-soft .tier-row:nth-child(2) .tier-label { background: var(--tier-a-soft); }
+.tier-board-soft .tier-row:nth-child(3) .tier-label { background: var(--tier-b-soft); }
+.tier-board-soft .tier-row:nth-child(4) .tier-label { background: var(--tier-c-soft); }
+.tier-board-soft .tier-row:nth-child(5) .tier-label { background: var(--tier-d-soft); }
+
+.tier-board-soft .tier-book {
+  color: var(--color-text);
+  font-size: var(--text-2xs);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-snug);
+}
+
+.tier-board-soft .tier-book span {
+  min-height: 34px;
+}
+
+.tier-board-soft .tier-book:hover span,
+.tier-board-soft .tier-book:focus-visible span {
+  color: var(--color-primary-dark);
+}

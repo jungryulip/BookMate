@@ -136,19 +136,20 @@ function renderTierList(tierList) {
 
     ["S", "A", "B", "C", "D"].forEach(grade => {
         const row = document.createElement("div");
-        row.className = "post-tier-row";
+        row.className = "tier-row";
 
         const label = document.createElement("strong");
+        label.className = "tier-label";
         label.textContent = grade;
 
         const books = document.createElement("div");
-        books.className = "post-tier-books";
+        books.className = "tier-dropzone";
 
         (tierList.items || [])
             .filter(item => item.grade === grade)
             .forEach(item => {
                 const link = document.createElement("a");
-                link.className = "post-tier-book";
+                link.className = "tier-book";
                 link.href =
                     `/pages/book/detail.html?id=${encodeURIComponent(item.bookId)}`;
                 link.title =
