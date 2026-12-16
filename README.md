@@ -20,9 +20,7 @@ BookMate는 도서 검색과 평점 기록을 중심으로 개인 책장, 티어
 
 기본적인 CRUD에서 출발해 **세션 기반 인증과 권한 분리**, **관리자 승인 흐름**, **외부 도서 API 연동**, **사용자 활동 데이터를 활용한 취향 분석**까지 구현 범위를 확장했습니다.
 
-<!-- TODO: 실제 서비스 화면 캡처 후 아래 주석을 교체하세요.
-![BookMate 주요 화면](docs/images/bookmate-overview.png)
--->
+![BookMate 주요 화면 — 홈, 책 목록, 티어리스트 결과, 커뮤니티](docs/images/bookmate-overview.png)
 
 ## ✨ 주요 기능
 
