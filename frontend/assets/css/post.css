@@ -177,7 +177,7 @@
 
 .post-search-form input:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(94 157 175 / 18%);
+    outline: 2px solid color-mix(in srgb, var(--teal-500) 18%, transparent);
 }
 
 .post-result-message {
@@ -247,7 +247,7 @@
 
 .post-sort-control select:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(94 157 175 / 18%);
+    outline: 2px solid color-mix(in srgb, var(--teal-500) 18%, transparent);
 }
 
 .post-sort-control option {
@@ -331,11 +331,11 @@
 }
 
 .post-table tbody tr.is-pinned {
-    background: rgb(94 157 175 / 6%);
+    background: color-mix(in srgb, var(--teal-500) 6%, transparent);
 }
 
 .post-table tbody tr.is-pinned:hover {
-    background: rgb(94 157 175 / 10%);
+    background: color-mix(in srgb, var(--teal-500) 10%, transparent);
 }
 
 .post-table tbody tr.is-pinned .post-category {
@@ -543,7 +543,7 @@
 #post-create-form select:focus,
 #post-create-form textarea:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(94 157 175 / 18%);
+    outline: 2px solid color-mix(in srgb, var(--teal-500) 18%, transparent);
 }
 
 .post-editor-form > .form-row,
@@ -650,9 +650,9 @@
     margin: 0 auto var(--space-6);
     padding: var(--space-5);
     box-sizing: border-box;
-    border: 1px solid #d2e4e8;
+    border: 1px solid var(--teal-200);
     border-radius: var(--radius-lg);
-    background: #f1f8fa;
+    background: var(--gray-50);
 }
 
 .post-worldcup-result h2 {
@@ -705,9 +705,9 @@
 .post-tier-list {
     margin: 0 0 var(--space-6);
     padding: var(--space-5);
-    border: 1px solid #d2e4e8;
+    border: 1px solid var(--teal-200);
     border-radius: var(--radius-lg);
-    background: #f1f8fa;
+    background: var(--gray-50);
 }
 
 .post-tier-list h2 {
@@ -717,16 +717,16 @@
 
 .post-tier-board {
     overflow: hidden;
-    border: 1px solid #d5e0e3;
+    border: 1px solid var(--teal-200);
     border-radius: var(--radius-md);
-    background: #eef7f9;
+    background: var(--gray-50);
 }
 
 .post-tier-row {
     display: grid;
     grid-template-columns: 92px 1fr;
     min-height: 104px;
-    border-bottom: 1px solid #d5e0e3;
+    border-bottom: 1px solid var(--teal-200);
 }
 
 .post-tier-row:last-child {
@@ -740,23 +740,23 @@
 }
 
 .post-tier-row:nth-child(1) > strong {
-    background: #ebbdbc;
+    background: var(--tier-s-soft);
 }
 
 .post-tier-row:nth-child(2) > strong {
-    background: #f1d5ba;
+    background: var(--tier-a-soft);
 }
 
 .post-tier-row:nth-child(3) > strong {
-    background: #f6eabf;
+    background: var(--tier-b-soft);
 }
 
 .post-tier-row:nth-child(4) > strong {
-    background: #f2f2c9;
+    background: var(--tier-c-soft);
 }
 
 .post-tier-row:nth-child(5) > strong {
-    background: #d5eac5;
+    background: var(--tier-d-soft);
 }
 
 .post-tier-books {
@@ -783,7 +783,7 @@
     height: 62px;
     object-fit: cover;
     border-radius: var(--radius-xs);
-    background: #e8ebed;
+    background: var(--gray-150);
 }
 
 .post-tier-book span {
@@ -855,7 +855,7 @@
 
 .post-comment-form textarea:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(94 157 175 / 18%);
+    outline: 2px solid color-mix(in srgb, var(--teal-500) 18%, transparent);
 }
 
 .post-comment-form-actions {
@@ -893,7 +893,7 @@
 }
 
 .post-comment-item.is-my-comment {
-    border-color: rgb(94 157 175 / 35%);
+    border-color: color-mix(in srgb, var(--teal-500) 35%, transparent);
 }
 
 .post-comment-item-header {
@@ -938,10 +938,10 @@
     left: 0;
     width: max-content;
     padding: var(--space-1);
-    border: 1px solid rgb(94 157 175 / 24%);
+    border: 1px solid color-mix(in srgb, var(--teal-500) 24%, transparent);
     border-radius: var(--radius-md);
     background: var(--color-background);
-    box-shadow: 0 10px 24px rgb(19 24 34 / 14%);
+    box-shadow: 0 10px 24px color-mix(in srgb, var(--color-shadow) 14%, transparent);
 }
 
 .member-bookshelf-prompt[hidden] {
@@ -964,7 +964,7 @@
 
 .member-bookshelf-prompt a:hover,
 .member-bookshelf-prompt a:focus-visible {
-    color: #ffffff;
+    color: var(--white);
     background: var(--color-primary);
     outline: none;
 }
@@ -1026,7 +1026,7 @@
 
 .post-comment-edit-form textarea:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(94 157 175 / 18%);
+    outline: 2px solid color-mix(in srgb, var(--teal-500) 18%, transparent);
 }
 
 .post-comment-edit-actions {
@@ -1131,7 +1131,7 @@
 .report-modal-backdrop {
     position: absolute;
     inset: 0;
-    background: rgb(0 0 0 / 42%);
+    background: color-mix(in srgb, var(--black) 42%, transparent);
 }
 
 .report-modal-dialog {
@@ -1208,7 +1208,7 @@
 .report-form select:focus,
 .report-form textarea:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(94 157 175 / 18%);
+    outline: 2px solid color-mix(in srgb, var(--teal-500) 18%, transparent);
 }
 
 #report-detail-length {

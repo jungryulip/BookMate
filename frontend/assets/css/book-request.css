@@ -9,7 +9,7 @@
   padding: var(--space-6);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
-  background: #ffffff;
+  background: var(--white);
 }
 
 .book-request-title {
@@ -66,7 +66,7 @@
 
 .book-catalog-search input:focus {
   border-color: var(--color-primary);
-  outline: 2px solid rgb(94 157 175 / 18%);
+  outline: 2px solid color-mix(in srgb, var(--teal-500) 18%, transparent);
 }
 
 .book-catalog-search .button {
@@ -84,7 +84,7 @@
 }
 
 .book-request-message[data-state="error"] {
-  color: #a6544e;
+  color: var(--red-600);
 }
 
 .book-search-results {
@@ -104,7 +104,7 @@
   padding: var(--space-4);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  background: #ffffff;
+  background: var(--white);
 }
 
 .book-search-card > img,

@@ -76,7 +76,7 @@
 
 .book-tools input:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(94 157 175 / 18%);
+    outline: 2px solid color-mix(in srgb, var(--teal-500) 18%, transparent);
 }
 
 #search-suggestions {
@@ -86,10 +86,10 @@
     right: 0;
     left: 0;
     overflow: hidden;
-    border: 1px solid rgb(94 157 175 / 28%);
+    border: 1px solid color-mix(in srgb, var(--teal-500) 28%, transparent);
     border-radius: var(--radius-lg);
     background: var(--color-background);
-    box-shadow: 0 14px 30px rgb(19 24 34 / 15%);
+    box-shadow: 0 14px 30px color-mix(in srgb, var(--color-shadow) 15%, transparent);
 }
 
 #search-suggestions button {
@@ -132,13 +132,13 @@
 }
 
 #search-suggestions .suggestion-type.is-book {
-    color: #4a7da2;
-    background: #e8f3f7;
+    color: var(--blue-700);
+    background: var(--teal-100);
 }
 
 #search-suggestions .suggestion-type.is-author {
-    color: #7366af;
-    background: #efebf7;
+    color: var(--violet-500);
+    background: var(--violet-100);
 }
 
 #search-suggestions strong,
@@ -284,7 +284,7 @@
 
 .book-sort-control select:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(94 157 175 / 18%);
+    outline: 2px solid color-mix(in srgb, var(--teal-500) 18%, transparent);
 }
 
 #book-status {
@@ -336,7 +336,7 @@
     border-radius: var(--radius-lg);
     color: var(--color-muted);
     background: var(--color-surface);
-    box-shadow: 0 3px 10px rgb(19 24 34 / 8%);
+    box-shadow: 0 3px 10px color-mix(in srgb, var(--color-shadow) 8%, transparent);
     text-align: center;
     font-size: var(--text-2xs);
     font-weight: var(--weight-bold);
@@ -345,7 +345,7 @@
 
 .book-card:hover .book-card-cover,
 .book-cover-link:focus-visible .book-card-cover {
-    box-shadow: 0 12px 26px rgb(94 157 175 / 18%);
+    box-shadow: 0 12px 26px color-mix(in srgb, var(--teal-500) 18%, transparent);
 }
 
 .book-cover-link:focus-visible {
@@ -372,9 +372,9 @@
     padding: var(--space-1) var(--space-2);
     border: 0;
     border-radius: var(--radius-full);
-    color: #ffffff;
-    background: var(--genre-badge-color, rgb(68 116 129 / 90%));
-    box-shadow: 0 3px 8px rgb(0 0 0 / 16%);
+    color: var(--white);
+    background: var(--genre-badge-color, color-mix(in srgb, var(--teal-700) 90%, transparent));
+    box-shadow: 0 3px 8px color-mix(in srgb, var(--black) 16%, transparent);
     font-size: var(--text-xs);
     font-weight: var(--weight-bold);
     line-height: 1;
@@ -430,7 +430,7 @@
 
 .book-page-numbers button.is-active {
     border-color: var(--color-primary);
-    color: #ffffff;
+    color: var(--white);
     background: var(--color-primary);
 }
 
@@ -443,10 +443,10 @@
     display: inline-block;
     margin-bottom: var(--space-2);
     padding: var(--space-1) var(--space-2);
-    border: 1px solid rgb(94 157 175 / 16%);
+    border: 1px solid color-mix(in srgb, var(--teal-500) 16%, transparent);
     border-radius: var(--radius-sm);
-    color: #447481;
-    background: rgb(94 157 175 / 11%);
+    color: var(--teal-700);
+    background: color-mix(in srgb, var(--teal-500) 11%, transparent);
     font-size: var(--text-2xs);
     font-weight: var(--weight-black);
     line-height: 1;
@@ -471,7 +471,7 @@
 
 .book-search-highlight {
     padding: 0;
-    color: #62a4ca;
+    color: var(--blue-400);
     background: transparent;
     font-weight: var(--weight-black);
     text-shadow: none;
@@ -492,7 +492,7 @@
 .book-author:focus-visible {
     color: var(--color-primary);
     text-decoration: underline;
-    text-decoration-color: rgb(94 157 175 / 55%);
+    text-decoration-color: color-mix(in srgb, var(--teal-500) 55%, transparent);
     text-decoration-thickness: 1px;
     text-underline-offset: 3px;
 }

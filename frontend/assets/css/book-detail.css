@@ -36,7 +36,7 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   background: var(--color-background);
-  box-shadow: 0 1px 3px rgb(19 24 34 / 10%), 0 1px 2px rgb(19 24 34 / 6%);
+  box-shadow: 0 1px 3px color-mix(in srgb, var(--color-shadow) 10%, transparent), 0 1px 2px color-mix(in srgb, var(--color-shadow) 6%, transparent);
 }
 
 .book-detail[hidden] {
@@ -112,8 +112,8 @@
   margin: 0 0 var(--space-2);
   padding: var(--space-1) var(--space-2);
   border-radius: var(--radius-full);
-  color: #ffffff;
-  background: var(--genre-badge-color, rgb(68 116 129 / 90%));
+  color: var(--white);
+  background: var(--genre-badge-color, color-mix(in srgb, var(--teal-700) 90%, transparent));
   font-size: var(--text-xs);
   font-weight: var(--weight-bold);
 }
@@ -199,8 +199,8 @@
   padding: var(--space-3) var(--space-4);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  background: rgb(255 255 255 / 98%);
-  box-shadow: 0 12px 30px rgb(19 24 34 / 14%);
+  background: color-mix(in srgb, var(--white) 98%, transparent);
+  box-shadow: 0 12px 30px color-mix(in srgb, var(--color-shadow) 14%, transparent);
   opacity: 0;
   pointer-events: none;
   transform: translateY(-4px);
@@ -266,9 +266,9 @@
 }
 
 .book-detail-rating .book-rating-distribution {
-  border-color: rgb(94 157 175 / 28%);
-  background: #ffffff;
-  box-shadow: 0 14px 34px rgb(19 24 35 / 20%);
+  border-color: color-mix(in srgb, var(--teal-500) 28%, transparent);
+  background: var(--white);
+  box-shadow: 0 14px 34px color-mix(in srgb, var(--color-shadow) 20%, transparent);
 }
 
 .book-detail-rating .book-rating-distribution > strong {
@@ -278,7 +278,7 @@
 
 .book-detail-rating .book-rating-distribution-row span,
 .book-detail-rating .book-rating-distribution-row em {
-  color: #4c545f;
+  color: var(--gray-750);
   font-size: var(--text-2xs);
 }
 
@@ -311,11 +311,11 @@
   top: calc(100% + 8px);
   right: 0;
   padding: var(--space-3) var(--space-4);
-  border: 1px solid rgb(152 72 61 / 18%);
+  border: 1px solid color-mix(in srgb, var(--red-700) 18%, transparent);
   border-radius: var(--radius-md);
   color: var(--color-danger);
-  background: rgb(255 255 255 / 96%);
-  box-shadow: 0 8px 24px rgb(19 24 34 / 14%);
+  background: color-mix(in srgb, var(--white) 96%, transparent);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--color-shadow) 14%, transparent);
   font-size: var(--text-sm);
   font-weight: var(--weight-bold);
   opacity: 0;
@@ -325,9 +325,9 @@
 }
 
 .rating-toast[data-state="success"] {
-  border-color: rgb(94 157 175 / 20%);
+  border-color: color-mix(in srgb, var(--teal-500) 20%, transparent);
   color: var(--color-primary);
-  background: rgb(231 243 246 / 97%);
+  background: color-mix(in srgb, var(--teal-100) 97%, transparent);
 }
 
 .rating-toast[data-visible="true"] {
@@ -404,7 +404,7 @@
   width: 48px;
   height: 52px;
   place-items: center;
-  color: #dadee1;
+  color: var(--teal-200);
   font-size: var(--text-5xl);
   line-height: 1;
   cursor: pointer;
@@ -414,7 +414,7 @@
 
 .rating-score-options label.is-filled {
   color: var(--color-warning);
-  filter: drop-shadow(0 3px 5px rgb(220 169 108 / 20%));
+  filter: drop-shadow(0 3px 5px color-mix(in srgb, var(--amber-400) 20%, transparent));
 }
 
 .rating-score-options input {
@@ -430,7 +430,7 @@
 
 .rating-score-options label:has(input:focus-visible) {
   border-radius: var(--radius-sm);
-  outline: 3px solid rgb(94 157 175 / 24%);
+  outline: 3px solid color-mix(in srgb, var(--teal-500) 24%, transparent);
   outline-offset: 1px;
 }
 
@@ -441,15 +441,15 @@
 @keyframes rating-star-pop {
   0% {
     transform: scale(1);
-    filter: drop-shadow(0 0 0 rgb(220 169 108 / 0%));
+    filter: drop-shadow(0 0 0 color-mix(in srgb, var(--amber-400) 0%, transparent));
   }
   45% {
     transform: translateY(-4px) scale(1.28) rotate(-5deg);
-    filter: drop-shadow(0 5px 8px rgb(220 169 108 / 45%));
+    filter: drop-shadow(0 5px 8px color-mix(in srgb, var(--amber-400) 45%, transparent));
   }
   100% {
     transform: scale(1);
-    filter: drop-shadow(0 3px 5px rgb(220 169 108 / 20%));
+    filter: drop-shadow(0 3px 5px color-mix(in srgb, var(--amber-400) 20%, transparent));
   }
 }
 
@@ -482,7 +482,7 @@
 
 .rating-form textarea:focus-visible {
   border-color: var(--color-primary);
-  outline: 2px solid rgb(94 157 175 / 18%);
+  outline: 2px solid color-mix(in srgb, var(--teal-500) 18%, transparent);
 }
 
 .rating-form-actions {
@@ -630,7 +630,7 @@
   background: var(--color-surface);
 }
 .reader-rating-card.is-my-rating {
-  border-color: rgb(94 157 175 / 35%);
+  border-color: color-mix(in srgb, var(--teal-500) 35%, transparent);
 }
 .reader-rating-card.is-deleted {
   opacity: 0.62;
@@ -694,7 +694,7 @@
   display: none;
 }
 .reader-rating-confirm-button {
-  color: #ffffff;
+  color: var(--white);
   background: var(--color-danger) !important;
 }
 .reader-rating-cancel-button {
@@ -703,7 +703,7 @@
   background: var(--color-background) !important;
 }
 .reader-rating-delete-confirmation button:focus-visible {
-  outline: 2px solid rgb(94 157 175 / 24%);
+  outline: 2px solid color-mix(in srgb, var(--teal-500) 24%, transparent);
   outline-offset: 1px;
 }
 .reader-rating-delete-confirmation button:disabled,
@@ -723,8 +723,8 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
   color: var(--color-text) !important;
-  background: rgb(255 255 255 / 98%);
-  box-shadow: 0 6px 18px rgb(19 24 34 / 14%);
+  background: color-mix(in srgb, var(--white) 98%, transparent);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--color-shadow) 14%, transparent);
   font-size: var(--text-2xs) !important;
   font-style: normal !important;
   font-weight: var(--weight-bold);
@@ -739,7 +739,7 @@
 }
 .reader-rating-delete-toast[data-state="success"] {
   color: var(--color-primary) !important;
-  border-color: rgb(94 157 175 / 25%);
+  border-color: color-mix(in srgb, var(--teal-500) 25%, transparent);
 }
 .reader-rating-delete-toast[data-state="error"] {
   color: var(--color-danger) !important;
@@ -874,7 +874,7 @@
   padding: var(--space-3) var(--space-3);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  background: #ffffff;
+  background: var(--white);
 }
 .book-tier-template-link:hover {
   border-color: var(--color-primary);

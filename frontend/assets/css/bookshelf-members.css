@@ -12,7 +12,7 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   background: var(--color-background);
-  box-shadow: 0 3px 14px rgb(19 24 34 / 6%);
+  box-shadow: 0 3px 14px color-mix(in srgb, var(--color-shadow) 6%, transparent);
 }
 
 .similar-members h2 {
@@ -59,8 +59,8 @@
   padding: var(--space-3) var(--space-4) var(--space-3) var(--space-8);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
-  background: #ffffff;
-  box-shadow: 0 3px 12px rgb(19 24 34 / 5%);
+  background: var(--white);
+  box-shadow: 0 3px 12px color-mix(in srgb, var(--color-shadow) 5%, transparent);
   outline: none;
   transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
 }
@@ -68,7 +68,7 @@
 .taste-match-card:hover {
   z-index: 5;
   border-color: color-mix(in srgb, var(--color-primary) 45%, var(--color-border));
-  box-shadow: 0 10px 24px rgb(19 24 34 / 12%);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--color-shadow) 12%, transparent);
   transform: translateY(-2px);
 }
 
@@ -87,7 +87,7 @@
   display: block;
   width: 34px;
   height: 40px;
-  filter: drop-shadow(0 3px 4px rgb(19 24 34 / 20%));
+  filter: drop-shadow(0 3px 4px color-mix(in srgb, var(--color-shadow) 20%, transparent));
 }
 
 .taste-match-rank svg {
@@ -99,28 +99,28 @@
 
 .taste-match-rank circle {
   fill: currentColor;
-  stroke: #ffffff;
+  stroke: var(--white);
   stroke-width: 1.5px;
 }
 
 .taste-match-rank .medal-ribbon {
-  fill: #5f7391;
+  fill: var(--blue-700);
 }
 
 .taste-match-rank .medal-star {
-  fill: rgb(255 255 255 / 92%);
+  fill: color-mix(in srgb, var(--white) 92%, transparent);
 }
 
 .taste-match-medal-1 {
-  color: #d6b372;
+  color: var(--amber-400);
 }
 
 .taste-match-medal-2 {
-  color: #9fa6ae;
+  color: var(--gray-500);
 }
 
 .taste-match-medal-3 {
-  color: #a97e61;
+  color: var(--amber-500);
 }
 
 .taste-match-user {
@@ -159,10 +159,10 @@
   left: 0;
   width: max-content;
   padding: var(--space-1);
-  border: 1px solid rgb(94 157 175 / 24%);
+  border: 1px solid color-mix(in srgb, var(--teal-500) 24%, transparent);
   border-radius: var(--radius-md);
   background: var(--color-background);
-  box-shadow: 0 10px 24px rgb(19 24 34 / 14%);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--color-shadow) 14%, transparent);
   white-space: nowrap;
 }
 
@@ -189,7 +189,7 @@
 
 .bookshelf-visit-prompt button:hover,
 .bookshelf-visit-prompt button:focus-visible {
-  color: #ffffff;
+  color: var(--white);
   background: var(--color-primary);
   outline: none;
 }
@@ -222,8 +222,8 @@
   padding: var(--space-4);
   border: 1px solid color-mix(in srgb, var(--color-primary) 35%, var(--color-border));
   border-radius: var(--radius-lg);
-  background: #ffffff;
-  box-shadow: 0 14px 30px rgb(19 24 34 / 16%);
+  background: var(--white);
+  box-shadow: 0 14px 30px color-mix(in srgb, var(--color-shadow) 16%, transparent);
   opacity: 0;
   pointer-events: none;
   transform: translateY(-5px);
