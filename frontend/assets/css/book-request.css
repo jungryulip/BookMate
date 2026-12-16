@@ -197,11 +197,6 @@
   gap: var(--space-2);
 }
 
-.book-request-actions .button {
-  min-height: 44px;
-  padding-inline: var(--space-5);
-}
-
 @media (max-width: 820px) {
   .book-search-results {
     grid-template-columns: 1fr;

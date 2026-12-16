@@ -305,17 +305,25 @@ button {
   outline: none;
 }
 
-.button-primary {
+/* 주 버튼. .button-teal은 같은 색에 그림자만 더한 변형 */
+.button-primary,
+.button-teal {
   border-color: var(--color-primary);
   color: var(--white);
   background: var(--color-primary);
 }
 
 .button-primary:hover,
-.button-primary:focus-visible {
+.button-primary:focus-visible,
+.button-teal:hover,
+.button-teal:focus-visible {
   border-color: var(--color-primary-dark);
   color: var(--white);
   background: var(--color-primary-dark);
+}
+
+.button-teal {
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--teal-500) 20%, transparent);
 }
 
 .button-white {
@@ -345,34 +353,6 @@ button {
   background: var(--teal-200);
 }
 
-.button-blue {
-  border-color: var(--blue-500);
-  color: var(--white);
-  background: var(--blue-500);
-  box-shadow: 0 4px 12px color-mix(in srgb, var(--blue-500) 22%, transparent);
-}
-
-.button-blue:hover,
-.button-blue:focus-visible {
-  border-color: var(--blue-600);
-  color: var(--white);
-  background: var(--blue-600);
-}
-
-.button-teal {
-  border-color: var(--color-primary);
-  color: var(--white);
-  background: var(--color-primary);
-  box-shadow: 0 4px 12px color-mix(in srgb, var(--teal-500) 20%, transparent);
-}
-
-.button-teal:hover,
-.button-teal:focus-visible {
-  border-color: var(--color-primary-dark);
-  color: var(--white);
-  background: var(--color-primary-dark);
-}
-
 .container {
   width: min(var(--container), calc(100% - 48px));
   margin: 0 auto;
@@ -382,16 +362,17 @@ button {
   border-bottom: 1px solid var(--color-border);
 }
 
+/* 크기: 기본 38px · small 36px · large 44px (large는 모바일에서도 44px 유지) */
 .button-small {
   min-height: 36px;
   padding: 0 var(--space-4);
 }
 
-.button-outline {
-  border-color: var(--color-border);
-  color: var(--color-text);
-  background: var(--color-background);
+.button.button-large {
+  min-height: 44px;
+  padding: 0 var(--space-5);
 }
+
 
 .page-main {
   display: grid;

@@ -43,7 +43,7 @@ function bookMarkup(book, selectable) {
       <p class="book-search-description">${escapeHtml(book.description)}</p>
       <div class="book-search-card-actions">
         <a href="${escapeHtml(book.sourceUrl)}" target="_blank" rel="noopener noreferrer">알라딘에서 도서 정보 보기</a>
-        ${selectable ? '<button class="button button-outline" type="button">이 책 선택</button>' : ""}
+        ${selectable ? '<button class="button" type="button">이 책 선택</button>' : ""}
       </div>
     </div>`;
 }

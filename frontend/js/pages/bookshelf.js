@@ -141,9 +141,9 @@ function renderBooks(root, books, initialTotal, ratingAverage) {
   container.innerHTML = `
     <div class="bookshelf-books-page" data-page-items></div>
     <nav class="list-pagination bookshelf-list-pagination" aria-label="후기 도서 페이지 이동">
-      <button class="button button-outline" type="button" data-pagination-prev>이전</button>
+      <button class="button" type="button" data-pagination-prev>이전</button>
       <div class="list-page-numbers" data-pagination-numbers aria-live="polite"></div>
-      <button class="button button-outline" type="button" data-pagination-next>다음</button>
+      <button class="button" type="button" data-pagination-next>다음</button>
     </nav>`;
   const pageItems = container.querySelector("[data-page-items]");
   const pagination = window.BookMateListPagination.create({
@@ -236,9 +236,9 @@ function renderPaginated(container, items, pageSize, label, renderPage, emptyTex
   container.innerHTML = `
     <div class="${pageClass}" data-page-items></div>
     <nav class="list-pagination bookshelf-list-pagination" aria-label="${label} 페이지 이동">
-      <button class="button button-outline" type="button" data-pagination-prev>이전</button>
+      <button class="button" type="button" data-pagination-prev>이전</button>
       <div class="list-page-numbers" data-pagination-numbers aria-live="polite"></div>
-      <button class="button button-outline" type="button" data-pagination-next>다음</button>
+      <button class="button" type="button" data-pagination-next>다음</button>
     </nav>`;
 
   const pageItems = container.querySelector("[data-page-items]");
