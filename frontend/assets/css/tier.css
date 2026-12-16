@@ -268,12 +268,7 @@
   margin: var(--space-8) 0 var(--space-3);
   color: var(--color-muted);
 }
-.tier-board {
-  overflow: hidden;
-  border: 1px solid var(--gray-300);
-  border-radius: var(--radius-lg);
-  background: var(--teal-950);
-}
+
 .tier-row {
   display: grid;
   grid-template-columns: 92px 1fr;
@@ -305,14 +300,7 @@
 .tier-row:nth-child(5) .tier-label {
   background: var(--tier-d);
 }
-.tier-dropzone {
-  display: flex;
-  flex-wrap: wrap;
-  align-content: flex-start;
-  gap: var(--space-2);
-  min-height: 126px;
-  padding: var(--space-2);
-}
+
 .tier-dropzone.drag-over {
   background: color-mix(in srgb, var(--teal-500) 15%, transparent);
   outline: 2px dashed var(--color-primary);
@@ -326,22 +314,9 @@
   border-radius: var(--radius-lg);
   background: var(--white);
 }
-.tier-book {
-  position: relative;
-  width: 72px;
-  cursor: grab;
-  user-select: none;
-}
+
 .tier-book:active {
   cursor: grabbing;
-}
-.tier-book img {
-  display: block;
-  width: 72px;
-  height: 104px;
-  object-fit: cover;
-  border-radius: var(--radius-xs);
-  background: var(--gray-150);
 }
 
 .readonly-tier-page .tier-book {
@@ -351,15 +326,7 @@
 .readonly-tier-page .tier-dropzone {
   cursor: default;
 }
-.tier-book span {
-  display: block;
-  overflow: hidden;
-  margin-top: var(--space-1);
-  color: var(--white);
-  font-size: var(--text-2xs);
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
+
 .book-pool .tier-book span {
   color: var(--color-text);
 }
@@ -675,36 +642,14 @@
 .maker-stats-button {
   margin-right: var(--space-10);
 }
-.tier-board {
-  border-color: var(--teal-200);
-  background: var(--teal-50);
-}
-.tier-row {
-  min-height: 104px;
-  border-bottom-color: var(--teal-200);
-}
-.tier-dropzone {
-  min-height: 104px;
-}
+
 .tier-book {
+  position: relative;
+  cursor: grab;
+  user-select: none;
   width: 68px;
 }
-.tier-book img {
-  width: 68px;
-  height: 78px;
-}
-.tier-book span {
-  display: -webkit-box;
-  min-height: 34px;
-  margin-top: var(--space-1);
-  overflow: hidden;
-  color: var(--color-text);
-  font-size: var(--text-2xs);
-  line-height: var(--leading-snug);
-  white-space: normal;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-}
+
 .tier-book::after {
   content: attr(data-tooltip);
   position: absolute;
@@ -728,16 +673,7 @@
   opacity: 1;
   transform: translate(-50%, 0);
 }
-.tier-book.is-dragging {
-  opacity: 0.28;
-}
-.drop-preview {
-  height: 116px !important;
-  border: 2px dashed var(--color-primary);
-  border-radius: var(--radius-sm);
-  background: color-mix(in srgb, var(--teal-500) 14%, transparent);
-  opacity: 0.65;
-}
+
 .stats-heading {
   display: flex;
   align-items: flex-end;
@@ -825,30 +761,51 @@
     grid-template-columns: 1fr;
   }
 }
-.tier-row, .tier-dropzone {
+.tier-row {
+  border-bottom-color: var(--teal-200);
   min-height: 104px;
 }
+
 .tier-dropzone {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: var(--space-2);
+  min-height: 104px;
   padding: var(--space-1);
 }
 .tier-book img {
+  display: block;
+  object-fit: cover;
+  border-radius: var(--radius-xs);
+  background: var(--gray-150);
+  width: 68px;
   height: 62px;
   pointer-events: none;
   user-select: none;
   -webkit-user-drag: none;
 }
 .tier-book span {
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  margin-top: var(--space-1);
+  overflow: hidden;
+  color: var(--color-text);
+  font-size: var(--text-2xs);
+  line-height: var(--leading-snug);
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
   min-height: 30px;
 }
 .drop-preview {
+  border: 2px dashed var(--color-primary);
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--teal-500) 14%, transparent);
+  opacity: 0.65;
   height: 96px !important;
 }
-.community-stats-board .stats-dropzone {
-  cursor: default;
-}
-.stats-tier-book {
-  cursor: default;
-}
+
 .stats-tier-book small {
   display: block;
   margin-top: 2px;
@@ -861,6 +818,7 @@
   min-height: 122px;
 }
 .community-stats-board .stats-dropzone {
+  cursor: default;
   min-height: 122px;
   padding: var(--space-1);
 }
@@ -880,6 +838,10 @@
   background: var(--color-primary-dark);
 }
 .tier-board {
+  overflow: hidden;
+  border: 1px solid var(--gray-300);
+  border-radius: var(--radius-lg);
+  border-color: var(--teal-200);
   background: var(--gray-50);
 }
 .tier-book.is-dragging {
@@ -943,6 +905,7 @@
   font-size: 1.05em;
 }
 .stats-tier-book {
+  cursor: default;
   position: relative;
   outline: none;
 }
