@@ -12,7 +12,7 @@
   border: 1px solid var(--color-border);
   border-radius: 14px;
   background: var(--color-background);
-  box-shadow: 0 3px 14px rgb(16 24 40 / 6%);
+  box-shadow: 0 3px 14px rgb(19 24 34 / 6%);
 }
 
 .similar-members h2 {
@@ -59,8 +59,8 @@
   padding: 14px 15px 14px 30px;
   border: 1px solid var(--color-border);
   border-radius: 12px;
-  background: #fff;
-  box-shadow: 0 3px 12px rgb(16 24 40 / 5%);
+  background: #ffffff;
+  box-shadow: 0 3px 12px rgb(19 24 34 / 5%);
   outline: none;
   transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
 }
@@ -68,7 +68,7 @@
 .taste-match-card:hover {
   z-index: 5;
   border-color: color-mix(in srgb, var(--color-primary) 45%, var(--color-border));
-  box-shadow: 0 10px 24px rgb(16 24 40 / 12%);
+  box-shadow: 0 10px 24px rgb(19 24 34 / 12%);
   transform: translateY(-2px);
 }
 
@@ -87,7 +87,7 @@
   display: block;
   width: 34px;
   height: 40px;
-  filter: drop-shadow(0 3px 4px rgb(16 24 40 / 20%));
+  filter: drop-shadow(0 3px 4px rgb(19 24 34 / 20%));
 }
 
 .taste-match-rank svg {
@@ -99,12 +99,12 @@
 
 .taste-match-rank circle {
   fill: currentColor;
-  stroke: #fff;
+  stroke: #ffffff;
   stroke-width: 1.5px;
 }
 
 .taste-match-rank .medal-ribbon {
-  fill: #5273a5;
+  fill: #5f7391;
 }
 
 .taste-match-rank .medal-star {
@@ -112,15 +112,15 @@
 }
 
 .taste-match-medal-1 {
-  color: #e9ad20;
+  color: #d6b372;
 }
 
 .taste-match-medal-2 {
-  color: #9ba7b4;
+  color: #9fa6ae;
 }
 
 .taste-match-medal-3 {
-  color: #bd7440;
+  color: #a97e61;
 }
 
 .taste-match-user {
@@ -159,10 +159,10 @@
   left: 0;
   width: max-content;
   padding: 6px;
-  border: 1px solid rgb(15 163 193 / 24%);
+  border: 1px solid rgb(94 157 175 / 24%);
   border-radius: 10px;
   background: var(--color-background);
-  box-shadow: 0 10px 24px rgb(16 24 40 / 14%);
+  box-shadow: 0 10px 24px rgb(19 24 34 / 14%);
   white-space: nowrap;
 }
 
@@ -189,7 +189,7 @@
 
 .bookshelf-visit-prompt button:hover,
 .bookshelf-visit-prompt button:focus-visible {
-  color: #fff;
+  color: #ffffff;
   background: var(--color-primary);
   outline: none;
 }
@@ -222,8 +222,8 @@
   padding: 15px;
   border: 1px solid color-mix(in srgb, var(--color-primary) 35%, var(--color-border));
   border-radius: 11px;
-  background: #fff;
-  box-shadow: 0 14px 30px rgb(16 24 40 / 16%);
+  background: #ffffff;
+  box-shadow: 0 14px 30px rgb(19 24 34 / 16%);
   opacity: 0;
   pointer-events: none;
   transform: translateY(-5px);

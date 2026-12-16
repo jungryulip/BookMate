@@ -177,7 +177,7 @@
 
 .post-search-form input:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(15 163 193 / 18%);
+    outline: 2px solid rgb(94 157 175 / 18%);
 }
 
 .post-result-message {
@@ -228,7 +228,7 @@
     border-radius: 999px;
     color: var(--color-muted);
     background-color: var(--color-background);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23667085' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236a707d' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
     background-position: right 13px center;
     background-repeat: no-repeat;
     font: inherit;
@@ -247,7 +247,7 @@
 
 .post-sort-control select:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(15 163 193 / 18%);
+    outline: 2px solid rgb(94 157 175 / 18%);
 }
 
 .post-sort-control option {
@@ -331,11 +331,11 @@
 }
 
 .post-table tbody tr.is-pinned {
-    background: rgb(15 163 193 / 6%);
+    background: rgb(94 157 175 / 6%);
 }
 
 .post-table tbody tr.is-pinned:hover {
-    background: rgb(15 163 193 / 10%);
+    background: rgb(94 157 175 / 10%);
 }
 
 .post-table tbody tr.is-pinned .post-category {
@@ -543,7 +543,7 @@
 #post-create-form select:focus,
 #post-create-form textarea:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(15 163 193 / 18%);
+    outline: 2px solid rgb(94 157 175 / 18%);
 }
 
 .post-editor-form > .form-row,
@@ -650,9 +650,9 @@
     margin: 0 auto 26px;
     padding: 20px;
     box-sizing: border-box;
-    border: 1px solid #c9e6ed;
+    border: 1px solid #d2e4e8;
     border-radius: 12px;
-    background: #edf9fc;
+    background: #f1f8fa;
 }
 
 .post-worldcup-result h2 {
@@ -705,9 +705,9 @@
 .post-tier-list {
     margin: 0 0 26px;
     padding: 22px;
-    border: 1px solid #c9e6ed;
+    border: 1px solid #d2e4e8;
     border-radius: 12px;
-    background: #edf9fc;
+    background: #f1f8fa;
 }
 
 .post-tier-list h2 {
@@ -717,21 +717,16 @@
 
 .post-tier-board {
     overflow: hidden;
-    border: 1px solid #cfe2e7;
+    border: 1px solid #d5e0e3;
     border-radius: 10px;
-    background: linear-gradient(
-            90deg,
-            #d8f2f7 0%,
-            #eaf8fb 38%,
-            #fbfeff 100%
-    );
+    background: #eef7f9;
 }
 
 .post-tier-row {
     display: grid;
     grid-template-columns: 92px 1fr;
     min-height: 104px;
-    border-bottom: 1px solid #cfe2e7;
+    border-bottom: 1px solid #d5e0e3;
 }
 
 .post-tier-row:last-child {
@@ -745,23 +740,23 @@
 }
 
 .post-tier-row:nth-child(1) > strong {
-    background: #ffb3b3;
+    background: #ebbdbc;
 }
 
 .post-tier-row:nth-child(2) > strong {
-    background: #ffd1a3;
+    background: #f1d5ba;
 }
 
 .post-tier-row:nth-child(3) > strong {
-    background: #ffe99f;
+    background: #f6eabf;
 }
 
 .post-tier-row:nth-child(4) > strong {
-    background: #f4f4ae;
+    background: #f2f2c9;
 }
 
 .post-tier-row:nth-child(5) > strong {
-    background: #ccefb0;
+    background: #d5eac5;
 }
 
 .post-tier-books {
@@ -788,7 +783,7 @@
     height: 62px;
     object-fit: cover;
     border-radius: 5px;
-    background: #e7ebee;
+    background: #e8ebed;
 }
 
 .post-tier-book span {
@@ -860,7 +855,7 @@
 
 .post-comment-form textarea:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(15 163 193 / 18%);
+    outline: 2px solid rgb(94 157 175 / 18%);
 }
 
 .post-comment-form-actions {
@@ -898,7 +893,7 @@
 }
 
 .post-comment-item.is-my-comment {
-    border-color: rgb(15 163 193 / 35%);
+    border-color: rgb(94 157 175 / 35%);
 }
 
 .post-comment-item-header {
@@ -943,10 +938,10 @@
     left: 0;
     width: max-content;
     padding: 6px;
-    border: 1px solid rgb(15 163 193 / 24%);
+    border: 1px solid rgb(94 157 175 / 24%);
     border-radius: 10px;
     background: var(--color-background);
-    box-shadow: 0 10px 24px rgb(16 24 40 / 14%);
+    box-shadow: 0 10px 24px rgb(19 24 34 / 14%);
 }
 
 .member-bookshelf-prompt[hidden] {
@@ -969,7 +964,7 @@
 
 .member-bookshelf-prompt a:hover,
 .member-bookshelf-prompt a:focus-visible {
-    color: #fff;
+    color: #ffffff;
     background: var(--color-primary);
     outline: none;
 }
@@ -1031,7 +1026,7 @@
 
 .post-comment-edit-form textarea:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(15 163 193 / 18%);
+    outline: 2px solid rgb(94 157 175 / 18%);
 }
 
 .post-comment-edit-actions {
@@ -1213,7 +1208,7 @@
 .report-form select:focus,
 .report-form textarea:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(15 163 193 / 18%);
+    outline: 2px solid rgb(94 157 175 / 18%);
 }
 
 #report-detail-length {

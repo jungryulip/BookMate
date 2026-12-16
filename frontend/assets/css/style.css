@@ -2,18 +2,18 @@
 
 :root {
   --color-background: #ffffff;
-  --color-surface: #f5f7f9;
+  --color-surface: #f6f7f8;
   --color-page-background: var(--color-surface);
-  --color-text: #1a1e24;
-  --color-muted: #6b7684;
-  --color-border: #e2e6ea;
-  --color-primary: #0fa3c1;
-  --color-primary-dark: #0b8ca6;
-  --color-primary-soft: #e0f5fa;
-  --color-danger: #e8385a;
-  --color-danger-soft: #fde8ed;
-  --color-warning: #c47f00;
-  --color-warning-soft: #fff3dc;
+  --color-text: #1b1e21;
+  --color-muted: #6f767e;
+  --color-border: #e3e6e8;
+  --color-primary: #5e9daf;
+  --color-primary-dark: #508796;
+  --color-primary-soft: #e7f3f6;
+  --color-danger: #c6636c;
+  --color-danger-soft: #f7eaed;
+  --color-warning: #b08755;
+  --color-warning-soft: #fbf4e6;
   --navbar-height: 76px;
   --radius: 8px;
   --radius-large: 14px;
@@ -81,17 +81,13 @@ button {
   display: inline-block;
   width: 1.2em;
   height: 1.2em;
-  background: linear-gradient(135deg, #00b8d4, #5b5df0 65%, #d946b9);
+  background: var(--color-primary);
   mask: url("/assets/icons/book-logo.svg") center / contain no-repeat;
   -webkit-mask: url("/assets/icons/book-logo.svg") center / contain no-repeat;
 }
 
 .brand strong {
-  color: #079fbd;
-  background: linear-gradient(100deg, #00b8d4 0%, #1689f2 32%, #5b5df0 62%, #d946b9 100%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--color-primary);
 }
 
 .main-nav {
@@ -239,7 +235,7 @@ button {
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   background: var(--color-background);
-  box-shadow: 0 10px 24px rgb(16 24 40 / 10%);
+  box-shadow: 0 10px 24px rgb(19 24 34 / 10%);
 }
 
 .dropdown:hover .dropdown-menu,
@@ -306,51 +302,51 @@ button {
 }
 
 .button-white {
-  border-color: #78c7d8;
-  color: #087e97;
+  border-color: #95c2cc;
+  color: #487a88;
   background: #ffffff;
-  box-shadow: 0 3px 10px rgb(15 163 193 / 10%);
+  box-shadow: 0 3px 10px rgb(94 157 175 / 10%);
 }
 
 .button-white:hover,
 .button-white:focus-visible {
   border-color: var(--color-primary);
   color: var(--color-primary-dark);
-  background: #f2fbfd;
+  background: #f5fafb;
 }
 
 .button-sky {
-  border-color: #8ed4e2;
-  color: #087e97;
-  background: #dff6fb;
+  border-color: #a7cfd7;
+  color: #487a88;
+  background: #e6f4f7;
 }
 
 .button-sky:hover,
 .button-sky:focus-visible {
-  border-color: #57bfd3;
-  color: #076d82;
-  background: #c9eff6;
+  border-color: #82b9c4;
+  color: #3d6975;
+  background: #d5ecf0;
 }
 
 .button-blue {
-  border-color: #1689f2;
+  border-color: #558bc9;
   color: #ffffff;
-  background: #1689f2;
-  box-shadow: 0 4px 12px rgb(22 137 242 / 22%);
+  background: #558bc9;
+  box-shadow: 0 4px 12px rgb(85 139 201 / 22%);
 }
 
 .button-blue:hover,
 .button-blue:focus-visible {
-  border-color: #0875d8;
+  border-color: #4778b2;
   color: #ffffff;
-  background: #0875d8;
+  background: #4778b2;
 }
 
 .button-teal {
   border-color: var(--color-primary);
   color: #ffffff;
   background: var(--color-primary);
-  box-shadow: 0 4px 12px rgb(15 163 193 / 20%);
+  box-shadow: 0 4px 12px rgb(94 157 175 / 20%);
 }
 
 .button-teal:hover,
@@ -409,7 +405,7 @@ button {
   border: 1px solid var(--color-border);
   border-radius: 14px;
   background: var(--color-background);
-  box-shadow: 0 10px 30px rgb(16 24 40 / 8%);
+  box-shadow: 0 10px 30px rgb(19 24 34 / 8%);
 }
 
 .auth-form {
@@ -423,7 +419,7 @@ button {
   width: 100%; min-height: 44px; padding: 0 12px;
   border: 1px solid var(--color-border); border-radius: 7px; font: inherit;
 }
-.auth-form input:focus { border-color: var(--color-primary); outline: 2px solid rgb(15 163 193 / 18%); }
+.auth-form input:focus { border-color: var(--color-primary); outline: 2px solid rgb(94 157 175 / 18%); }
 .auth-form small { color: var(--color-muted); }
 .auth-form > .button {
   min-width: 112px;
@@ -432,7 +428,7 @@ button {
 }
 .field-with-button { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
 .form-message { min-height: 24px; margin: 5px 0 0 !important; font-size: .9rem; }
-.form-message.error { color: #b42318; }
+.form-message.error { color: #98483d; }
 .form-message.success { color: var(--color-primary); }
 .auth-help { margin: 20px 0 0 !important; font-size: .92rem; }
 .auth-help a { color: var(--color-primary); font-weight: 700; }
@@ -480,7 +476,7 @@ button {
 .book-search-form input:focus,
 .book-search-form select:focus {
   border-color: var(--color-primary);
-  outline: 2px solid rgb(15 163 193 / 18%);
+  outline: 2px solid rgb(94 157 175 / 18%);
 }
 
 .book-page-content .book-status {
@@ -513,7 +509,7 @@ button {
   justify-content: center;
   border-radius: 7px;
   color: var(--color-muted);
-  background: #e9ecef;
+  background: #eaecee;
 }
 
 .book-cover img {
@@ -562,7 +558,7 @@ button {
 
 .book-card .book-rating {
   margin-top: 16px;
-  color: #9a6700;
+  color: #8b6d42;
   font-weight: 700;
 }
 
@@ -586,11 +582,11 @@ button {
   max-width: min(560px, calc(100vw - 32px));
   margin: 0;
   padding: 13px 19px;
-  border: 1px solid rgb(15 163 193 / 24%);
+  border: 1px solid rgb(94 157 175 / 24%);
   border-radius: 10px;
   color: var(--color-primary-dark);
-  background: rgb(245 253 255 / 98%);
-  box-shadow: 0 12px 32px rgb(16 24 40 / 17%);
+  background: rgb(247 252 253 / 98%);
+  box-shadow: 0 12px 32px rgb(19 24 34 / 17%);
   font-size: 0.92rem;
   font-weight: 800;
   line-height: 1.5;
@@ -607,27 +603,22 @@ button {
 }
 
 .flash-toast[data-state="warning"] {
-  border-color: #f2a900;
-  color: #8a4300;
-  background: rgb(255 244 204 / 98%);
-  box-shadow: 0 12px 32px rgb(180 83 9 / 22%);
+  border-color: #dcb16e;
+  color: #784e32;
+  background: rgb(250 244 220 / 98%);
+  box-shadow: 0 12px 32px rgb(156 99 68 / 22%);
 }
 
-/* 페이지 상단에서 공통으로 사용하는 BookMate 그라데이션 제목 */
+/* 페이지 상단에서 공통으로 사용하는 BookMate 제목 */
 .page-gradient-title {
   display: inline-block;
   width: fit-content;
   margin: 0;
-  color: #079fbd;
-  background: linear-gradient(100deg, #00b8d4 0%, #1689f2 32%, #5b5df0 62%, #d946b9 100%);
-  background-clip: text;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--color-primary);
   font-size: clamp(34px, 4vw, 44px) !important;
   font-weight: 900;
   line-height: 1.4 !important;
   letter-spacing: -0.35px !important;
-  text-shadow: 0 4px 18px rgb(22 137 242 / 22%);
 }
 
 .page-title-emoji,
@@ -641,7 +632,7 @@ button {
 }
 
 .page-title-icon {
-  background: linear-gradient(135deg, #00b8d4, #5b5df0 65%, #d946b9);
+  background: var(--color-primary);
   mask: center / contain no-repeat;
   -webkit-mask: center / contain no-repeat;
 }
@@ -698,38 +689,38 @@ button {
 }
 
 .category-chip.category-genre {
-  color: #087b96;
-  background: #dff6fb;
+  color: #467787;
+  background: #e6f4f7;
 }
 
 .category-chip.category-series {
-  color: #6541b5;
-  background: #eee8ff;
+  color: #615193;
+  background: #edeaf7;
 }
 
 .category-chip.category-author {
-  color: #b54727;
-  background: #ffebe3;
+  color: #9c5b49;
+  background: #f9ede8;
 }
 
 .category-chip.category-theme {
-  color: #247a50;
-  background: #e1f5e9;
+  color: #48735a;
+  background: #e7f3eb;
 }
 
 .category-chip.category-default {
-  color: #53606d;
-  background: #edf0f3;
+  color: #585f67;
+  background: #eef0f2;
 }
 
-.genre-badge[data-genre="소설"] { --genre-badge-color: rgb(20 126 120 / 92%); }
-.genre-badge[data-genre="판타지"] { --genre-badge-color: rgb(105 76 190 / 92%); }
-.genre-badge[data-genre="SF"] { --genre-badge-color: rgb(28 111 189 / 92%); }
-.genre-badge[data-genre="추리"] { --genre-badge-color: rgb(184 94 28 / 92%); }
-.genre-badge[data-genre="인문/사회"] { --genre-badge-color: rgb(51 126 84 / 92%); }
-.genre-badge[data-genre="자기계발"] { --genre-badge-color: rgb(202 128 18 / 93%); }
-.genre-badge[data-genre="과학/IT"] { --genre-badge-color: rgb(21 137 162 / 92%); }
-.genre-badge[data-genre="기타"] { --genre-badge-color: rgb(91 98 112 / 92%); }
+.genre-badge[data-genre="소설"] { --genre-badge-color: rgb(72 120 116 / 92%); }
+.genre-badge[data-genre="판타지"] { --genre-badge-color: rgb(102 90 156 / 92%); }
+.genre-badge[data-genre="SF"] { --genre-badge-color: rgb(70 112 158 / 92%); }
+.genre-badge[data-genre="추리"] { --genre-badge-color: rgb(161 108 76 / 92%); }
+.genre-badge[data-genre="인문/사회"] { --genre-badge-color: rgb(80 120 94 / 92%); }
+.genre-badge[data-genre="자기계발"] { --genre-badge-color: rgb(181 137 89 / 93%); }
+.genre-badge[data-genre="과학/IT"] { --genre-badge-color: rgb(80 132 147 / 92%); }
+.genre-badge[data-genre="기타"] { --genre-badge-color: rgb(94 98 106 / 92%); }
 
 .list-pagination {
   display: flex;
@@ -772,7 +763,7 @@ button {
 
 .list-page-numbers button.is-active {
   border-color: var(--color-primary);
-  color: #fff;
+  color: #ffffff;
   background: var(--color-primary);
 }
 
@@ -787,11 +778,11 @@ button {
   padding: 10px 16px;
   align-items: center;
   justify-content: center;
-  border: 1px solid #b9e4ed;
+  border: 1px solid #c7e1e6;
   border-radius: 999px;
   color: var(--color-primary-dark);
-  background: #fff;
-  box-shadow: 0 4px 12px rgb(16 24 40 / 6%);
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgb(19 24 34 / 6%);
   cursor: pointer;
   font: inherit;
   font-size: 15px;
@@ -809,7 +800,7 @@ button {
   border-color: var(--color-primary);
   color: var(--color-primary-dark);
   background: var(--color-primary-soft);
-  box-shadow: 0 8px 20px rgb(15 163 193 / 16%);
+  box-shadow: 0 8px 20px rgb(94 157 175 / 16%);
   text-decoration: none;
   transform: translateX(-3px);
   outline: none;
@@ -867,13 +858,13 @@ button {
   padding: 5px 9px;
   border: 0;
   border-radius: 999px;
-  color: #fff !important;
-  background: #159447;
+  color: #ffffff !important;
+  background: #518b5e;
   font-size: 0.76rem;
   font-weight: 800;
   line-height: 1;
   letter-spacing: -0.02em;
-  box-shadow: 0 2px 6px rgb(12 86 39 / 22%);
+  box-shadow: 0 2px 6px rgb(45 81 53 / 22%);
 }
 
 .participation-badge::before {
@@ -924,7 +915,7 @@ button {
 
 .list-search-form.list-search-form input:focus {
   border-color: var(--color-primary);
-  outline: 2px solid rgb(15 163 193 / 18%);
+  outline: 2px solid rgb(94 157 175 / 18%);
 }
 
 /* 목록 페이지 공용 검색 결과 제목 */

@@ -76,7 +76,7 @@
 
 .book-tools input:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(15 163 193 / 18%);
+    outline: 2px solid rgb(94 157 175 / 18%);
 }
 
 #search-suggestions {
@@ -86,10 +86,10 @@
     right: 0;
     left: 0;
     overflow: hidden;
-    border: 1px solid rgb(15 163 193 / 28%);
+    border: 1px solid rgb(94 157 175 / 28%);
     border-radius: 12px;
     background: var(--color-background);
-    box-shadow: 0 14px 30px rgb(16 24 40 / 15%);
+    box-shadow: 0 14px 30px rgb(19 24 34 / 15%);
 }
 
 #search-suggestions button {
@@ -132,13 +132,13 @@
 }
 
 #search-suggestions .suggestion-type.is-book {
-    color: #087fbd;
-    background: #e2f5fb;
+    color: #4a7da2;
+    background: #e8f3f7;
 }
 
 #search-suggestions .suggestion-type.is-author {
-    color: #7656d6;
-    background: #f0eafe;
+    color: #7366af;
+    background: #efebf7;
 }
 
 #search-suggestions strong,
@@ -246,7 +246,7 @@
     border-radius: 999px;
     color: var(--color-muted);
     background-color: var(--color-background);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23667085' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%236a707d' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
     background-position: right 13px center;
     background-repeat: no-repeat;
     font: inherit;
@@ -284,7 +284,7 @@
 
 .book-sort-control select:focus {
     border-color: var(--color-primary);
-    outline: 2px solid rgb(15 163 193 / 18%);
+    outline: 2px solid rgb(94 157 175 / 18%);
 }
 
 #book-status {
@@ -336,7 +336,7 @@
     border-radius: 11px;
     color: var(--color-muted);
     background: var(--color-surface);
-    box-shadow: 0 3px 10px rgb(16 24 40 / 8%);
+    box-shadow: 0 3px 10px rgb(19 24 34 / 8%);
     text-align: center;
     font-size: 12px;
     font-weight: 700;
@@ -345,7 +345,7 @@
 
 .book-card:hover .book-card-cover,
 .book-cover-link:focus-visible .book-card-cover {
-    box-shadow: 0 12px 26px rgb(15 163 193 / 18%);
+    box-shadow: 0 12px 26px rgb(94 157 175 / 18%);
 }
 
 .book-cover-link:focus-visible {
@@ -372,8 +372,8 @@
     padding: 4px 10px;
     border: 0;
     border-radius: 999px;
-    color: #fff;
-    background: var(--genre-badge-color, rgb(8 120 143 / 90%));
+    color: #ffffff;
+    background: var(--genre-badge-color, rgb(68 116 129 / 90%));
     box-shadow: 0 3px 8px rgb(0 0 0 / 16%);
     font-size: 0.82rem;
     font-weight: 700;
@@ -430,7 +430,7 @@
 
 .book-page-numbers button.is-active {
     border-color: var(--color-primary);
-    color: #fff;
+    color: #ffffff;
     background: var(--color-primary);
 }
 
@@ -443,10 +443,10 @@
     display: inline-block;
     margin-bottom: 7px;
     padding: 5px 9px;
-    border: 1px solid rgb(15 163 193 / 16%);
+    border: 1px solid rgb(94 157 175 / 16%);
     border-radius: 6px;
-    color: #08788f;
-    background: rgb(15 163 193 / 11%);
+    color: #447481;
+    background: rgb(94 157 175 / 11%);
     font-size: 12px;
     font-weight: 750;
     line-height: 1;
@@ -471,7 +471,7 @@
 
 .book-search-highlight {
     padding: 0;
-    color: #00a8e8;
+    color: #62a4ca;
     background: transparent;
     font-weight: 900;
     text-shadow: none;
@@ -492,7 +492,7 @@
 .book-author:focus-visible {
     color: var(--color-primary);
     text-decoration: underline;
-    text-decoration-color: rgb(15 163 193 / 55%);
+    text-decoration-color: rgb(94 157 175 / 55%);
     text-decoration-thickness: 1px;
     text-underline-offset: 3px;
 }

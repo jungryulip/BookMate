@@ -38,7 +38,7 @@
   padding: 28px;
   border: 1px solid var(--color-border);
   border-radius: 14px;
-  background: #fff;
+  background: #ffffff;
 }
 
 .admin-section-footer {
@@ -63,45 +63,45 @@
   display: none;
 }
 .admin-live-toast[data-state="delete"] {
-  border-color: rgb(180 35 24 / 28%);
-  color: #9f2f27;
-  background: rgb(255 246 245 / 98%);
-  box-shadow: 0 12px 32px rgb(127 29 29 / 14%);
+  border-color: rgb(152 72 61 / 28%);
+  color: #87473f;
+  background: rgb(252 247 246 / 98%);
+  box-shadow: 0 12px 32px rgb(107 52 48 / 14%);
 }
 .admin-delete-start {
-  border-color: #e5a7a2;
-  color: #a33a32;
-  background: #fff;
+  border-color: #d4afab;
+  color: #8c4e47;
+  background: #ffffff;
 }
 .admin-delete-start:hover {
-  border-color: #d9847d;
-  color: #8f2f28;
-  background: #fff5f4;
+  border-color: #c4908b;
+  color: #7a423c;
+  background: #fcf6f5;
   transform: none;
   box-shadow: none;
 }
 .admin-section.is-selection-mode .admin-delete-start {
   border-color: var(--color-danger);
-  color: #fff;
+  color: #ffffff;
   background: var(--color-danger);
 }
 .admin-section.is-selection-mode .admin-delete-start:hover {
-  border-color: #b42318;
-  color: #fff;
-  background: #b42318;
+  border-color: #98483d;
+  color: #ffffff;
+  background: #98483d;
 }
 .admin-section.is-selection-mode tbody tr[data-deletable="true"] {
   cursor: pointer;
 }
 .admin-section.is-selection-mode tbody tr[data-deletable="true"]:hover td {
-  background: #fff7f6;
+  background: #fdf8f7;
 }
 .admin-section.is-selection-mode tbody tr.is-selected td {
-  background: #ffe9e7;
+  background: #f9ebea;
 }
 .admin-section.is-selection-mode tbody tr.is-selected td:first-child {
   box-shadow: inset 4px 0 0 var(--color-danger);
-  color: #a52b23;
+  color: #8c473e;
   font-weight: 800;
 }
 .admin-section.is-selection-mode tbody tr.is-not-deletable {
@@ -138,7 +138,7 @@
 }
 .admin-table th {
   color: var(--color-muted);
-  background: #f8fafb;
+  background: #f9fafa;
   font-size: 0.78rem;
 }
 .admin-book-review-table {
@@ -165,11 +165,11 @@
   width: max-content;
   max-width: min(360px, 70vw);
   padding: 7px 10px;
-  border: 1px solid rgb(15 23 42 / 12%);
+  border: 1px solid rgb(19 24 35 / 12%);
   border-radius: 7px;
-  color: #fff;
-  background: #26323d;
-  box-shadow: 0 7px 20px rgb(15 23 42 / 18%);
+  color: #ffffff;
+  background: #2a3138;
+  box-shadow: 0 7px 20px rgb(19 24 35 / 18%);
   font-size: 0.78rem;
   font-weight: 500;
   line-height: 1.45;
@@ -204,96 +204,96 @@
   font-weight: 700;
 }
 .admin-role-user {
-  color: #087b96;
-  background: #dff6fb;
+  color: #467787;
+  background: #e6f4f7;
 }
 .admin-role-admin {
-  color: #6541b5;
-  background: #eee8ff;
+  color: #615193;
+  background: #edeaf7;
 }
 .admin-status-pending {
-  color: #8a5a00;
-  background: #fff3cd;
+  color: #7c603a;
+  background: #faf3dd;
 }
 .admin-status-approved {
-  color: #087b96;
-  background: #dff6fb;
+  color: #467787;
+  background: #e6f4f7;
 }
 .admin-status-active {
-  color: #087b96;
-  background: #dff6fb;
+  color: #467787;
+  background: #e6f4f7;
 }
 .admin-status-rejected, .admin-status-deleted, .admin-status-hidden {
-  color: #b42318;
-  background: #fee4e2;
+  color: #98483d;
+  background: #f6e7e6;
 }
 .admin-status-hidden_by_writer {
-  color: #8a5a00;
-  background: #fff3cd;
+  color: #7c603a;
+  background: #faf3dd;
 }
 .admin-status-deleted_by_writer, .admin-status-deleted_by_admin {
-  color: #b42318;
-  background: #fee4e2;
+  color: #98483d;
+  background: #f6e7e6;
 }
 .admin-status-unknown {
-  color: #53606d;
-  background: #edf0f3;
+  color: #585f67;
+  background: #eef0f2;
 }
 .admin-post-public {
-  color: #087b96;
-  background: #dff6fb;
+  color: #467787;
+  background: #e6f4f7;
 }
 .admin-post-private {
-  color: #59636b;
-  background: #e9edf0;
+  color: #5c6267;
+  background: #eaedef;
 }
 .admin-category-badge.category-genre {
-  color: #087b96;
-  background: #dff6fb;
+  color: #467787;
+  background: #e6f4f7;
 }
 .admin-category-badge.category-series {
-  color: #6541b5;
-  background: #eee8ff;
+  color: #615193;
+  background: #edeaf7;
 }
 .admin-category-badge.category-author {
-  color: #b54727;
-  background: #ffebe3;
+  color: #9c5b49;
+  background: #f9ede8;
 }
 .admin-category-badge.category-theme {
-  color: #247a50;
-  background: #e1f5e9;
+  color: #48735a;
+  background: #e7f3eb;
 }
 .admin-category-badge.category-default {
-  color: #53606d;
-  background: #edf0f3;
+  color: #585f67;
+  background: #eef0f2;
 }
 .admin-category-badge.genre-badge {
-  color: #fff;
-  background: var(--genre-badge-color, rgb(8 120 143 / 90%));
+  color: #ffffff;
+  background: var(--genre-badge-color, rgb(68 116 129 / 90%));
 }
 .admin-action-button {
   padding: 6px 9px;
   border: 1px solid var(--color-primary);
   border-radius: 6px;
   color: var(--color-primary-dark);
-  background: #fff;
+  background: #ffffff;
   cursor: pointer;
   transition: transform 0.16s ease, box-shadow 0.16s ease, color 0.16s ease, background-color 0.16s ease;
 }
 .admin-action-button:hover {
-  color: #fff;
+  color: #ffffff;
   background: var(--color-primary);
   transform: translateY(-1px);
-  box-shadow: 0 4px 10px rgb(15 163 193 / 20%);
+  box-shadow: 0 4px 10px rgb(94 157 175 / 20%);
 }
 .admin-action-danger {
   border-color: var(--color-danger);
   color: var(--color-danger);
 }
 .admin-action-danger:hover {
-  color: #fff;
+  color: #ffffff;
   background: var(--color-danger);
-  box-shadow: 0 4px 10px rgb(220 53 69 / 18%);
+  box-shadow: 0 4px 10px rgb(187 93 93 / 18%);
 }
 .admin-comment-content {
   max-width: 360px;
@@ -301,23 +301,23 @@
   overflow-wrap: anywhere;
 }
 .admin-state-activate {
-  border-color: #38a9b8;
-  color: #147988;
-  background: #eefbfc;
+  border-color: #6aa3ab;
+  color: #46747d;
+  background: #f2fafa;
 }
 .admin-state-activate:hover {
-  border-color: #147988;
-  color: #fff;
-  background: #147988;
+  border-color: #46747d;
+  color: #ffffff;
+  background: #46747d;
 }
 .admin-state-release {
   border-color: var(--color-primary);
   color: var(--color-primary-dark);
-  background: #fff;
+  background: #ffffff;
 }
 .admin-state-release:hover {
   border-color: var(--color-primary);
-  color: #fff;
+  color: #ffffff;
   background: var(--color-primary);
 }
 /* 신고 관리 */
@@ -345,7 +345,7 @@
   border: 1px solid var(--color-border);
   border-radius: 999px;
   color: var(--color-muted);
-  background: #fff;
+  background: #ffffff;
   font: inherit;
   font-size: 0.8rem;
   font-weight: 700;
@@ -372,7 +372,7 @@
   border: 1px solid var(--color-border);
   border-radius: 7px;
   color: var(--color-text);
-  background: #fff;
+  background: #ffffff;
   font: inherit;
   font-size: 0.82rem;
 }
@@ -389,7 +389,7 @@
   border: 1px solid var(--color-primary);
   border-radius: 7px;
   color: var(--color-primary-dark);
-  background: #fff;
+  background: #ffffff;
   font: inherit;
   font-size: 0.8rem;
   font-weight: 700;
@@ -397,7 +397,7 @@
 }
 
 .admin-report-search button:hover {
-  color: #fff;
+  color: #ffffff;
   background: var(--color-primary);
 }
 @media (max-width: 650px) {
