@@ -1,45 +1,45 @@
 .worldcup-page {
   min-height: calc(100vh - var(--navbar-height));
-  padding: 32px 20px 90px;
+  padding: var(--page-pad-top) var(--page-pad-x) var(--page-pad-bottom);
 }
 .worldcup-container {
-  width: min(1180px, 100%);
+  width: min(var(--container), 100%);
   margin: auto;
 }
 .worldcup-header {
   display: flex;
   align-items: end;
   justify-content: space-between;
-  gap: 24px;
-  margin-bottom: 28px;
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
 }
 .worldcup-list-header {
   align-items: center;
 }
 .worldcup-list-header {
-  margin-bottom: 18px;
+  margin-bottom: var(--space-4);
 }
 .worldcup-header h1 {
   margin: 0;
-  font-size: clamp(2rem, 5vw, 3.4rem);
-  letter-spacing: -0.06em;
+  font-size: var(--text-page-title);
+  letter-spacing: var(--tracking-tighter);
   color: #1a2327;
 }
 .worldcup-header p {
-  margin: 10px 0 0;
+  margin: var(--space-2) 0 0;
   color: #6b767b;
 }
 .worldcup-actions {
   display: flex;
-  gap: 10px;
+  gap: var(--space-2);
   flex-wrap: wrap;
 }
 .worldcup-play-actions {
   justify-content: flex-end;
-  gap: 12px;
+  gap: var(--space-3);
 }
 .worldcup-stats-spacing {
-  margin-right: 42px;
+  margin-right: var(--space-10);
 }
 .worldcup-start-action {
   display: flex;
@@ -47,20 +47,20 @@
 }
 .worldcup-search {
   display: flex;
-  gap: 8px;
-  margin-bottom: 24px;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
 }
 .worldcup-search input, .worldcup-form input, .worldcup-form select, .worldcup-form textarea {
   width: 100%;
-  padding: 13px 15px;
+  padding: var(--space-3) var(--space-4);
   border: 1px solid #d2dadd;
-  border-radius: 10px;
+  border-radius: var(--radius-md);
   font: inherit;
 }
 .worldcup-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-  gap: 16px;
+  gap: var(--space-4);
 }
 .worldcup-card {
   position: relative;
@@ -69,7 +69,7 @@
   flex-direction: column;
   overflow: hidden;
   border: 1px solid var(--color-border);
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
   background: #ffffff;
   color: inherit;
   text-decoration: none;
@@ -134,7 +134,7 @@
   object-position: center 24%;
 }
 .worldcup-cover b {
-  font-size: 1.6rem;
+  font-size: var(--text-2xl);
   color: var(--color-primary-dark);
 }
 .worldcup-card-body {
@@ -144,14 +144,14 @@
   flex: 1;
   min-width: 0;
   flex-direction: column;
-  padding: 16px;
+  padding: var(--space-4);
   background: #ffffff;
 }
 .worldcup-card-body h3 {
-  margin: 10px 0 6px;
+  margin: var(--space-2) 0 var(--space-1);
   color: var(--color-text);
-  font-size: 1.15rem;
-  font-weight: 650;
+  font-size: var(--text-lg);
+  font-weight: var(--weight-bold);
   overflow-wrap: anywhere;
 }
 .worldcup-card-body p {
@@ -159,23 +159,23 @@
   overflow: hidden;
   margin: 0;
   color: #6f797d;
-  font-size: 0.88rem;
+  font-size: var(--text-sm);
 }
 .worldcup-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: var(--space-2);
   color: #6f7e82;
-  font-size: 0.78rem;
+  font-size: var(--text-2xs);
 }
 .worldcup-category-badge {
-  padding: 4px 10px;
-  border-radius: 999px;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-full);
   color: #467787;
   background: #e6f4f7;
-  font-size: 0.82rem;
-  font-weight: 700;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-bold);
 }
 .worldcup-category-badge.category-genre {
   color: #467787;
@@ -186,8 +186,8 @@
   background: #eef0f2;
 }
 .worldcup-count {
-  margin-left: 5px;
-  padding-right: 14px;
+  margin-left: var(--space-1);
+  padding-right: var(--space-3);
   border-right: 1px solid var(--color-border);
 }
 .worldcup-status {
@@ -197,39 +197,39 @@
 }
 .worldcup-form {
   display: grid;
-  gap: 18px;
+  gap: var(--space-4);
 }
 .worldcup-form label {
   display: grid;
-  gap: 7px;
-  font-weight: 800;
+  gap: var(--space-2);
+  font-weight: var(--weight-black);
 }
 .worldcup-picker {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-  gap: 10px;
+  gap: var(--space-2);
   max-height: 520px;
   overflow: auto;
-  padding: 12px;
+  padding: var(--space-3);
   border: 1px solid #dfe5e7;
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
   background: #ffffff;
 }
 .worldcup-book-option {
   display: flex;
-  gap: 9px;
+  gap: var(--space-2);
   align-items: center;
-  padding: 9px;
+  padding: var(--space-2);
   border: 1px solid #e5e9eb;
-  border-radius: 10px;
-  font-weight: 500 !important;
+  border-radius: var(--radius-md);
+  font-weight: var(--weight-medium) !important;
 }
 .worldcup-book-option img, .worldcup-book-option .cover-placeholder {
   width: 38px;
   height: 54px;
   object-fit: cover;
   background: #ebeff1;
-  border-radius: 4px;
+  border-radius: var(--radius-xs);
 }
 .worldcup-book-option span:nth-child(2) {
   min-width: 0;
@@ -247,7 +247,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 15px;
+  gap: var(--space-4);
 }
 
 .worldcup-create-page #worldcup-filter-label[hidden],
@@ -279,19 +279,19 @@
 .worldcup-create-page #worldcup-template-category,
 .worldcup-create-page #worldcup-template-filter {
   color: #406b77;
-  font-weight: 700;
+  font-weight: var(--weight-bold);
   cursor: pointer;
 }
 
 .worldcup-create-page #worldcup-template-description {
   resize: vertical;
-  line-height: 1.65;
+  line-height: var(--leading-relaxed);
 }
 .round-picker {
   display: flex;
-  gap: 14px;
+  gap: var(--space-3);
   justify-content: center;
-  margin: 36px 0;
+  margin: var(--space-8) 0;
 }
 .round-choice {
   cursor: pointer;
@@ -302,12 +302,12 @@
 }
 .round-choice span {
   display: block;
-  padding: 22px 42px;
+  padding: var(--space-5) var(--space-10);
   border: 2px solid #d9e2e4;
-  border-radius: 16px;
+  border-radius: var(--radius-xl);
   background: #ffffff;
-  font-size: 1.35rem;
-  font-weight: 900;
+  font-size: var(--text-xl);
+  font-weight: var(--weight-black);
 }
 .round-choice input:checked + span {
   border-color: var(--color-primary);
@@ -318,17 +318,17 @@
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  gap: 25px;
+  gap: var(--space-6);
   max-width: 900px;
-  margin: 30px auto;
+  margin: var(--space-8) auto;
 }
 .versus-card {
   cursor: pointer;
   border: 0;
-  border-radius: 20px;
+  border-radius: var(--radius-xl);
   background: transparent;
   box-shadow: none;
-  padding: 22px;
+  padding: var(--space-5);
   text-align: center;
   transition: 0.18s;
 }
@@ -339,19 +339,19 @@
   width: min(230px, 100%);
   aspect-ratio: 2/3;
   object-fit: cover;
-  border-radius: 10px;
+  border-radius: var(--radius-md);
   background: #ebeef0;
 }
 .versus-card h2 {
-  margin: 15px 0 5px;
+  margin: var(--space-4) 0 var(--space-1);
 }
 .versus-card p {
   margin: 0;
   color: #747d80;
 }
 .vs-mark {
-  font-size: 1.5rem;
-  font-weight: 1000;
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-black);
   color: var(--color-primary);
 }
 .match-progress {
@@ -361,18 +361,18 @@
   display: block;
   color: var(--color-primary-dark);
   font-size: clamp(1.7rem, 3vw, 2.35rem);
-  font-weight: 900;
+  font-weight: var(--weight-black);
 }
 .match-progress p {
-  margin: 5px 0 15px;
+  margin: var(--space-1) 0 var(--space-4);
   color: var(--color-text);
-  font-size: 1.08rem;
-  font-weight: 750;
+  font-size: var(--text-lg);
+  font-weight: var(--weight-black);
 }
 .progress-track {
   height: 8px;
   background: #dfe6e7;
-  border-radius: 5px;
+  border-radius: var(--radius-xs);
   overflow: hidden;
 }
 .progress-track i {
@@ -383,13 +383,13 @@
 }
 .winner-hero {
   text-align: center;
-  margin: 25px auto 14px;
+  margin: var(--space-6) auto var(--space-3);
 }
 .winner-hero > p {
-  margin: 0 0 16px;
+  margin: 0 0 var(--space-4);
   color: var(--color-primary-dark);
-  font-size: 1.45rem;
-  font-weight: 900;
+  font-size: var(--text-2xl);
+  font-weight: var(--weight-black);
 }
 .winner-hero a {
   display: inline-flex;
@@ -403,18 +403,18 @@
   width: 125px;
   aspect-ratio: 2/3;
   object-fit: cover;
-  border-radius: 12px;
+  border-radius: var(--radius-lg);
   box-shadow: 0 12px 30px #1b2a3330;
 }
 .winner-hero h2 {
   display: block;
-  font-size: 2rem;
-  margin: 12px 0 5px;
+  font-size: var(--text-4xl);
+  margin: var(--space-3) 0 var(--space-1);
   color: var(--color-primary);
 }
 .bracket-scroll {
   overflow-x: visible;
-  padding: 4px 8px 28px;
+  padding: var(--space-1) var(--space-2) var(--space-6);
 }
 .bracket {
   display: flex;
@@ -428,20 +428,20 @@
 }
 .bracket-round h3 {
   text-align: center;
-  margin: 0 0 10px;
+  margin: 0 0 var(--space-2);
   color: var(--color-primary-dark);
-  font-size: 0.95rem;
+  font-size: var(--text-base);
 }
 .bracket-round-matches {
   display: grid;
   grid-template-columns: repeat(var(--match-count), minmax(0, 1fr));
-  gap: 12px;
+  gap: var(--space-3);
 }
 .bracket-match {
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  gap: 6px;
+  gap: var(--space-1);
   min-width: 0;
   border: 0;
   background: transparent;
@@ -491,10 +491,10 @@
   align-items: center;
   flex: 0 0 60px;
   flex-direction: column;
-  gap: 4px;
+  gap: var(--space-1);
   min-width: 0;
   padding: 0;
-  border-radius: 5px;
+  border-radius: var(--radius-xs);
   color: inherit;
   text-decoration: none;
   transition: background-color 0.16s ease;
@@ -509,7 +509,7 @@
 }
 .bracket-entry.is-winner {
   background: transparent;
-  font-weight: 900;
+  font-weight: var(--weight-black);
   color: var(--color-primary-dark);
 }
 .bracket-entry.is-winner::after {
@@ -525,8 +525,8 @@
   color: #ffffff;
   background: var(--color-primary);
   box-shadow: 0 3px 8px rgb(94 157 175 / 24%);
-  font-size: 0.65rem;
-  font-weight: 900;
+  font-size: var(--text-2xs);
+  font-weight: var(--weight-black);
   place-items: center;
 }
 .bracket-entry.is-winner img {
@@ -538,7 +538,7 @@
   height: 78px;
   flex: 0 0 auto;
   object-fit: cover;
-  border-radius: 3px;
+  border-radius: var(--radius-xs);
 }
 .bracket-entry span {
   display: -webkit-box;
@@ -546,8 +546,8 @@
   overflow: hidden;
   width: 100%;
   min-height: 2.7em;
-  font-size: 0.72rem;
-  line-height: 1.35;
+  font-size: var(--text-2xs);
+  line-height: var(--leading-snug);
   text-align: center;
   white-space: normal;
   -webkit-box-orient: vertical;
@@ -559,14 +559,14 @@
   top: calc(var(--navbar-height) + 18px);
   left: 50%;
   margin: 0;
-  padding: 11px 17px;
+  padding: var(--space-3) var(--space-4);
   border: 1px solid rgb(94 157 175 / 22%);
-  border-radius: 9px;
+  border-radius: var(--radius-md);
   color: var(--color-primary-dark);
   background: rgb(242 249 250 / 98%);
   box-shadow: 0 10px 28px rgb(19 24 34 / 16%);
-  font-size: 0.9rem;
-  font-weight: 800;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-black);
   opacity: 0;
   pointer-events: none;
   transform: translate(-50%, -7px);
@@ -580,7 +580,7 @@
   width: min(520px, calc(100% - 32px));
   padding: 0;
   border: 0;
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
   box-shadow: 0 20px 70px rgb(0 0 0 / 25%);
 }
 .worldcup-share-dialog::backdrop {
@@ -588,8 +588,8 @@
 }
 .worldcup-share-dialog form {
   display: grid;
-  gap: 15px;
-  padding: 26px;
+  gap: var(--space-4);
+  padding: var(--space-6);
 }
 .worldcup-share-dialog h2,
 .worldcup-share-dialog p {
@@ -597,22 +597,22 @@
 }
 .worldcup-share-dialog p {
   color: var(--color-muted);
-  font-size: 0.9rem;
+  font-size: var(--text-sm);
 }
 .worldcup-share-dialog label {
   display: grid;
-  gap: 8px;
-  font-weight: 800;
+  gap: var(--space-2);
+  font-weight: var(--weight-black);
 }
 .worldcup-share-dialog textarea {
   width: 100%;
-  padding: 13px 14px;
+  padding: var(--space-3) var(--space-3);
   border: 1px solid var(--color-border);
-  border-radius: 10px;
+  border-radius: var(--radius-md);
   color: var(--color-text);
   background: #ffffff;
   font: inherit;
-  line-height: 1.6;
+  line-height: var(--leading-relaxed);
   resize: vertical;
 }
 .worldcup-share-dialog textarea:focus {
@@ -622,19 +622,19 @@
 .worldcup-share-dialog-actions {
   display: flex;
   justify-content: flex-end;
-  gap: 8px;
+  gap: var(--space-2);
 }
 .stats-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 40px 0 15px;
+  margin: var(--space-10) 0 var(--space-4);
 }
 .stats-table-wrap {
   overflow: auto;
   background: #ffffff;
   border: 1px solid #dee5e6;
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
 }
 .stats-table {
   width: 100%;
@@ -642,7 +642,7 @@
   min-width: 760px;
 }
 .stats-table th, .stats-table td {
-  padding: 13px;
+  padding: var(--space-3);
   border-bottom: 1px solid #e8ecee;
   text-align: center;
 }
@@ -654,22 +654,22 @@
   text-align: left !important;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: var(--space-2);
 }
 .stats-book img {
   width: 38px;
   height: 52px;
   object-fit: cover;
-  border-radius: 4px;
+  border-radius: var(--radius-xs);
 }
 .stats-book a {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: var(--space-2);
   color: inherit;
   text-decoration: none;
 }
-@media (max-width: 700px) {
+@media (max-width: 820px) {
   .worldcup-header {
     align-items: start;
     flex-direction: column;
@@ -684,14 +684,14 @@
     width: 140px;
   }
   .round-choice span {
-    padding: 18px 26px;
+    padding: var(--space-4) var(--space-6);
   }
   .worldcup-stats-spacing {
     margin-right: 0;
   }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1024px) {
   .bracket-scroll {
     overflow-x: auto;
   }
